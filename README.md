@@ -53,7 +53,7 @@ Cleans, transforms, and analyzes a large-scale real-world survey dataset to answ
 
 | File | Description |
 |---|---|
-| `Assignment_1.ipynb` | Full analysis — preprocessing, EDA, visualizations, insights |
+| `developer-survey-eda.ipynb` | Full analysis — preprocessing, EDA, visualizations, insights |
 | `survey_results_public_1.csv` + `_2.csv` | Raw survey data (split) — merged in notebook |
 | `survey_results_schema.csv` | Question codebook — maps column names to full questions |
 
