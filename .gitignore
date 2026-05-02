@@ -1,0 +1,6 @@
+.ipynb_checkpoints
+.mrx-link-logs
+__pycache__/
+Assi1.ipynb
+*.pdf
+survey_results_public.csv
